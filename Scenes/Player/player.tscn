@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://dr63u5aywwskx"]
+
+[ext_resource type="Script" path="res://Scenes/Player/player.gd" id="1_a76ws"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y671q"]
+albedo_color = Color(1, 0.0843764, 0.1071, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_b4qeh"]
+material = SubResource("StandardMaterial3D_y671q")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5td34"]
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_a76ws")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_b4qeh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_5td34")

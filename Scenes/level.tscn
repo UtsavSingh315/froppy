@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://db4kxfb2w170e"]
+
+[ext_resource type="PackedScene" uid="uid://bestepx2bkpob" path="res://Scenes/platforms/leaf.tscn" id="1_slgce"]
+[ext_resource type="PackedScene" uid="uid://dr63u5aywwskx" path="res://Scenes/Player/player.tscn" id="2_a6oen"]
+
+[node name="Level" type="Node3D"]
+
+[node name="Leaf" parent="." instance=ExtResource("1_slgce")]
+
+[node name="Leaf2" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -3.97266, 0, -6.13697)
+
+[node name="Leaf3" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.71561, 0, -10.3245)
+
+[node name="Player" parent="." instance=ExtResource("2_a6oen")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.936457, 0)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 12.5031, -5.02729)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.800888, 0.598814, 0, -0.598814, 0.800888, 0, 11.0159, 13.0396)
