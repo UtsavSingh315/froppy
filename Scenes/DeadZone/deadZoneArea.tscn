@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://xc0godfj2a7v"]
+
+[ext_resource type="Script" path="res://Scenes/DeadZone/dead_zone_area.gd" id="1_yvtg2"]
+
+[node name="DeadZoneArea" type="Area3D"]
+script = ExtResource("1_yvtg2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

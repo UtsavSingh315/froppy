@@ -28,6 +28,8 @@ project/assembly_name="froppy"
 [global_group]
 
 player=""
+dead-zone=""
+platform=""
 
 [input_devices]
 

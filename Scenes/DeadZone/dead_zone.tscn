@@ -1,0 +1,35 @@
+[gd_scene load_steps=7 format=3 uid="uid://b6d47ss3bnp3s"]
+
+[ext_resource type="Script" path="res://Scenes/DeadZone/dead_zone.gd" id="1_l5omm"]
+[ext_resource type="PackedScene" uid="uid://xc0godfj2a7v" path="res://Scenes/DeadZone/deadZoneArea.tscn" id="2_5g5pa"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r242s"]
+albedo_color = Color(0.2035, 1, 0.19, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n4myd"]
+material = SubResource("StandardMaterial3D_r242s")
+size = Vector3(5, 0.2, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ejiy4"]
+size = Vector3(5, 0.2, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_twf8n"]
+size = Vector3(5, 0.05, 5)
+
+[node name="DeadZone" type="StaticBody3D" groups=["dead-zone"]]
+script = ExtResource("1_l5omm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_n4myd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.995108, 0, 0, 0, 0.995108, 0, 0, 0, 0.995108, 0, 0, 0)
+shape = SubResource("BoxShape3D_ejiy4")
+
+[node name="DeadZoneArea" parent="." instance=ExtResource("2_5g5pa")]
+
+[node name="CollisionShape3D" parent="DeadZoneArea" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.127623, 0)
+shape = SubResource("BoxShape3D_twf8n")
+
+[editable path="DeadZoneArea"]

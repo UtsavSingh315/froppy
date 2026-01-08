@@ -9,6 +9,6 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	#if PlayerBody:
-		#position.z = PlayerBody.position.z - 4
-	pass
+	if PlayerBody:
+		position.z = PlayerBody.position.z + 5.5 
+		position.x = PlayerBody.position.x 
