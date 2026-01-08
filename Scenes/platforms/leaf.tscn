@@ -1,12 +1,20 @@
-[gd_scene load_steps=3 format=3 uid="uid://bestepx2bkpob"]
+[gd_scene load_steps=5 format=3 uid="uid://bestepx2bkpob"]
+
+[ext_resource type="Script" path="res://Scenes/platforms/leaf.gd" id="1_b4np7"]
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_q5fag"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_55c46"]
 height = 0.0870276
 
-[node name="Leaf" type="StaticBody3D"]
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_fltyv"]
+height = 0.0102119
+
+[node name="Leaf" type="CharacterBody3D" node_paths=PackedStringArray("sinkTimer")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+motion_mode = 1
+script = ExtResource("1_b4np7")
+sinkTimer = NodePath("Timer")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.0441411, 0, 0, 0, 1, 0, 0, 0)
@@ -14,3 +22,16 @@ mesh = SubResource("CylinderMesh_q5fag")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("CylinderShape3D_55c46")
+
+[node name="Area3D" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0517297, 0)
+shape = SubResource("CylinderShape3D_fltyv")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[connection signal="area_entered" from="Area3D" to="." method="_on_area_3d_area_entered"]
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

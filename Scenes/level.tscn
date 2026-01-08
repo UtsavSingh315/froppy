@@ -1,26 +1,100 @@
-[gd_scene load_steps=4 format=3 uid="uid://db4kxfb2w170e"]
+[gd_scene load_steps=5 format=3 uid="uid://db4kxfb2w170e"]
 
 [ext_resource type="Script" path="res://Scenes/level.gd" id="1_aepm2"]
 [ext_resource type="PackedScene" uid="uid://bestepx2bkpob" path="res://Scenes/platforms/leaf.tscn" id="1_slgce"]
 [ext_resource type="PackedScene" uid="uid://dr63u5aywwskx" path="res://Scenes/Player/player.tscn" id="2_a6oen"]
+[ext_resource type="Script" path="res://Scenes/camera_3d.gd" id="3_g0exh"]
 
-[node name="Level" type="Node3D" node_paths=PackedStringArray("Player")]
+[node name="Level" type="Node3D"]
 script = ExtResource("1_aepm2")
-Player = NodePath("Player")
 
 [node name="Leaf" parent="." instance=ExtResource("1_slgce")]
 
 [node name="Leaf2" parent="." instance=ExtResource("1_slgce")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -3.97266, 0, -6.13697)
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -1.31932, 0, -4.3949)
 
 [node name="Leaf3" parent="." instance=ExtResource("1_slgce")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.71561, 0, -10.3245)
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.83693, 0, -10.3245)
+
+[node name="Leaf4" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 3.41244, 0, -6.76049)
+
+[node name="Leaf6" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -4.76369, 0, -17.5251)
+
+[node name="Leaf15" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -4.76369, 0, -28.4667)
+
+[node name="Leaf9" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -1.37245, 0, -22.4029)
+
+[node name="Leaf23" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -9.8698, 0, -49.803)
+
+[node name="Leaf24" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -6.47856, 0, -43.7391)
+
+[node name="Leaf19" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -4.76369, 0, -59.2857)
+
+[node name="Leaf20" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -1.37245, 0, -64.1635)
+
+[node name="Leaf5" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2.46416, 0, -12.0666)
+
+[node name="Leaf13" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.83693, 0, -33.1196)
+
+[node name="Leaf14" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2.46416, 0, -34.8617)
+
+[node name="Leaf7" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -5.59989, 0, -8.04819)
+
+[node name="Leaf8" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.76327, 0, -16.5727)
+
+[node name="Leaf10" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.7838, 0, -27.2812)
+
+[node name="Leaf11" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.660571, 0, -40.4114)
+
+[node name="Leaf16" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(1.42402, 0, 2.64049, 0, 3, 0, -2.64049, 0, 1.42402, 3.29686, 0, -52.6527)
+
+[node name="Leaf17" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(1.42402, 0, 2.64049, 0, 3, 0, -2.64049, 0, 1.42402, -0.278072, 0, -49.694)
+
+[node name="Leaf18" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(1.42402, 0, 2.64049, 0, 3, 0, -2.64049, 0, 1.42402, -4.30659, 0, -53.9157)
+
+[node name="Leaf12" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 5.86639, 0, -39.459)
+
+[node name="Leaf21" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -0.660571, 0, -69.6803)
+
+[node name="Leaf25" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(1.96909, 0, -2.26334, 0, 3, 0, 2.26334, 0, 1.96909, -7.74597, 0, -80.0617)
+
+[node name="Leaf26" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(1.96909, 0, -2.26334, 0, 3, 0, 2.26334, 0, 1.96909, -1.84006, 0, -80.7048)
+
+[node name="Leaf27" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(1.96909, 0, -2.26334, 0, 3, 0, 2.26334, 0, 1.96909, 2.7893, 0, -83.7887)
+
+[node name="Leaf22" parent="." instance=ExtResource("1_slgce")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 5.86639, 0, -68.7279)
 
 [node name="Player" parent="." instance=ExtResource("2_a6oen")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.936457, 0)
 
-[node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 12.5031, -5.02729)
+[node name="Camera3D" type="Camera3D" parent="Player" node_paths=PackedStringArray("PlayerBody")]
+transform = Transform3D(1, 0, 0, 0, 0.970173, 0.242413, 0, -0.242413, 0.970173, 0, 3.99071, 5.53869)
+script = ExtResource("3_g0exh")
+PlayerBody = NodePath("..")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.800888, 0.598814, 0, -0.598814, 0.800888, 0, 11.0159, 13.0396)
